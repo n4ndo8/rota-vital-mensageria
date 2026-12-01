@@ -1,0 +1,39 @@
+name: Experimentos de mensageria
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '*.py'
+      - 'requirements.txt'
+      - 'compose.yaml'
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/evidencias.yml'
+permissions:
+  contents: read
+jobs:
+  experimentos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Preparar dependencias e capturas
+        run: |
+          python -m pip install -r requirements.txt playwright
+          python -m playwright install --with-deps chromium
+      - name: Executar testes, produtor e consumidores contra ElasticMQ
+        run: python scripts/experimentos.py
+      - name: Capturar comandos e resultados
+        if: always()
+        run: python scripts/capturas.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidencias-mensageria
+          path: evidencias/
+      - name: Encerrar o emulador
+        if: always()
+        run: docker compose down

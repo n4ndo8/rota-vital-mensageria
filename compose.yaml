@@ -1,0 +1,5 @@
+services:
+  elasticmq:
+    image: softwaremill/elasticmq-native:latest
+    ports:
+      - "127.0.0.1:9324:9324"
