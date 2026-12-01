@@ -1,0 +1,105 @@
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python --version
+Python 3.13.18
+
+Exit code: 0
+$ docker --version
+Docker version 28.0.4, build b8034c0
+
+Exit code: 0
+$ aws --version
+aws-cli/2.42.5 Python/3.14.10 Linux/7.0.0-1020-azure exe/x86_64.ubuntu.24
+
+Exit code: 0
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python -m pip freeze
+boto3==1.44.17
+botocore==1.44.17
+greenlet==3.5.6
+jmespath==1.1.0
+playwright==1.65.2
+python-dateutil==2.9.0.post0
+s3transfer==0.19.3
+six==1.17.0
+urllib3==2.8.0
+
+Exit code: 0
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python -m unittest discover -s tests -v
+test_confirma_somente_apos_processar (test_mensageria.MensageriaTest.test_confirma_somente_apos_processar) ... ok
+test_falha_no_delete_nao_registra_confirmacao (test_mensageria.MensageriaTest.test_falha_no_delete_nao_registra_confirmacao) ... ok
+test_falha_no_processamento_nao_confirma (test_mensageria.MensageriaTest.test_falha_no_processamento_nao_confirma) ... ok
+test_guia_preserva_identificador_e_hospital (test_mensageria.MensageriaTest.test_guia_preserva_identificador_e_hospital) ... ok
+test_invalida_nao_e_apagada (test_mensageria.MensageriaTest.test_invalida_nao_e_apagada) ... ok
+test_produtor_envia_vinte_validas_e_uma_invalida (test_mensageria.MensageriaTest.test_produtor_envia_vinte_validas_e_uma_invalida) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
+
+Exit code: 0
+$ docker compose up -d
+ elasticmq Pulling 
+ d49a2dee86fb Pulling fs layer 
+ 2b439e726ad7 Pulling fs layer 
+ bb9b492570c3 Pulling fs layer 
+ 6435ebd86477 Pulling fs layer 
+ 048eb82d43f2 Pulling fs layer 
+ 316d2745a982 Pulling fs layer 
+ 6435ebd86477 Waiting 
+ 048eb82d43f2 Waiting 
+ 316d2745a982 Waiting 
+ 2b439e726ad7 Downloading [=========>                                         ]  3.476kB/17.75kB
+ 2b439e726ad7 Downloading [==================================================>]  17.75kB/17.75kB
+ 2b439e726ad7 Verifying Checksum 
+ 2b439e726ad7 Download complete 
+ d49a2dee86fb Downloading [>                                                  ]  48.51kB/3.805MB
+ bb9b492570c3 Downloading [==================================================>]     119B/119B
+ bb9b492570c3 Verifying Checksum 
+ bb9b492570c3 Download complete 
+ d49a2dee86fb Verifying Checksum 
+ d49a2dee86fb Download complete 
+ d49a2dee86fb Extracting [>                                                  ]  65.54kB/3.805MB
+ d49a2dee86fb Extracting [==================================================>]  3.805MB/3.805MB
+ d49a2dee86fb Pull complete 
+ 2b439e726ad7 Extracting [==================================================>]  17.75kB/17.75kB
+ 2b439e726ad7 Extracting [==================================================>]  17.75kB/17.75kB
+ 048eb82d43f2 Download complete 
+ 6435ebd86477 Downloading [>                                                  ]  294.3kB/28.77MB
+ 316d2745a982 Downloading [==================================================>]     352B/352B
+ 316d2745a982 Verifying Checksum 
+ 316d2745a982 Download complete 
+ 6435ebd86477 Downloading [=========================================>         ]  23.59MB/28.77MB
+ 6435ebd86477 Verifying Checksum 
+ 6435ebd86477 Download complete 
+ 2b439e726ad7 Pull complete 
+ bb9b492570c3 Extracting [==================================================>]     119B/119B
+ bb9b492570c3 Extracting [==================================================>]     119B/119B
+ bb9b492570c3 Pull complete 
+ 6435ebd86477 Extracting [>                                                  ]  294.9kB/28.77MB
+ 6435ebd86477 Extracting [===================>                               ]  11.21MB/28.77MB
+ 6435ebd86477 Extracting [=========================================>         ]  23.59MB/28.77MB
+ 6435ebd86477 Extracting [==================================================>]  28.77MB/28.77MB
+ 6435ebd86477 Pull complete 
+ 048eb82d43f2 Extracting [==================================================>]     174B/174B
+ 048eb82d43f2 Extracting [==================================================>]     174B/174B
+ 048eb82d43f2 Pull complete 
+ 316d2745a982 Extracting [==================================================>]     352B/352B
+ 316d2745a982 Extracting [==================================================>]     352B/352B
+ 316d2745a982 Pull complete 
+ elasticmq Pulled 
+ Network rota-vital-mensageria_default  Creating
+ Network rota-vital-mensageria_default  Created
+ Container rota-vital-mensageria-elasticmq-1  Creating
+ Container rota-vital-mensageria-elasticmq-1  Created
+ Container rota-vital-mensageria-elasticmq-1  Starting
+ Container rota-vital-mensageria-elasticmq-1  Started
+
+Exit code: 0
+$ docker compose ps
+NAME                                IMAGE                                  COMMAND                  SERVICE     CREATED        STATUS                  PORTS
+rota-vital-mensageria-elasticmq-1   softwaremill/elasticmq-native:latest   "/sbin/tini -- /opt/…"   elasticmq   1 second ago   Up Less than a second   127.0.0.1:9324->9324/tcp
+
+Exit code: 0
+$ docker image inspect softwaremill/elasticmq-native:latest --format '{{json .RepoDigests}}'
+["softwaremill/elasticmq-native@sha256:e4580ab9ad1bd5cd37b4ba04911bc5ccc8cd2d9ab4de56ece65acee71c24e05c"]
+
+Exit code: 0

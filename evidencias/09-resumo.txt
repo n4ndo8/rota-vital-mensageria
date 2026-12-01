@@ -1,0 +1,28 @@
+RELATORIO DE EXPERIMENTOS REAIS
+https://github.com/n4ndo8/rota-vital-mensageria/actions/runs/46740277321
+Data UTC: 2026-12-01T20:43:06.742493+00:00
+Commit: b30b6946098ea2a4b700cb48429bc8ead0d33f18
+
+Cenario: um / fila guias-um
+Publicadas: 21; guias confirmadas: 20
+Divisao por PID: {'3097': 20}
+Ordem de recebimento mantida: True
+Ordem de conclusao mantida: True
+MessageId invalido: 1bb7e4e0-3b19-4e61-b644-0a0387d73796
+Reentrega apos 15.024 s (visibility timeout: 15 s)
+  PID 3097; tentativa 1; 2026-12-01T20:43:22.785294+00:00
+  PID 3097; tentativa 2; 2026-12-01T20:43:37.808887+00:00
+Apenas a mensagem invalida permanece na fila.
+
+Cenario: dois / fila guias-dois
+Publicadas: 21; guias confirmadas: 20
+Divisao por PID: {'3124': 10, '3123': 10}
+Ordem de recebimento mantida: False
+Ordem de conclusao mantida: False
+MessageId invalido: 093ce5a1-f722-49d2-b205-a265372faaf5
+Reentrega apos 15.027 s (visibility timeout: 15 s)
+  PID 3124; tentativa 1; 2026-12-01T20:43:41.841608+00:00
+  PID 3124; tentativa 2; 2026-12-01T20:43:56.868812+00:00
+Apenas a mensagem invalida permanece na fila.
+
+Todos os testes e experimentos passaram

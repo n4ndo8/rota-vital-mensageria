@@ -20,7 +20,30 @@ O projeto é independente do backend Java do integrador e da atividade serverles
 
 ## Resultados e evidências
 
-EM_EXECUCAO: resultados serão preenchidos após validar o workflow.
+**Seis testes da lógica e todos os experimentos de integração passaram.**
+[Execução verificável no GitHub Actions](https://github.com/n4ndo8/rota-vital-mensageria/actions/runs/46740277321)
+em **01/12/2026, às 17h43 (America/Fortaleza)**.
+
+| Medida | Um consumidor | Dois consumidores |
+|---|---|---|
+| Fila | `guias-um` | `guias-dois` |
+| Mensagens publicadas | 20 válidas + 1 inválida | 20 válidas + 1 inválida |
+| Guias confirmadas | 20 | 20 |
+| Divisão por PID | 3097: 20 guias | 3123: 10 guias; 3124: 10 guias |
+| Ordem de conclusão | Mantida nesta execução | Alterada: G-R-008 concluiu antes de G-R-007 |
+| Contador da inválida | 1 → 2 | 1 → 2 |
+| Intervalo entre entregas da inválida | 15,024 s | 15,027 s |
+| Mensagens restantes | Apenas a inválida | Apenas a inválida |
+
+[Índice das 14 capturas e logs](evidencias/LEIA-ME.md) ·
+[Resultados completos em JSON](evidencias/resultados.json).
+
+![Resumo dos experimentos executados](evidencias/09-resumo-p1.png)
+
+Ambiente registrado: ElasticMQ 1.7.1, Docker 28.0.4, Python 3.13.18, boto3 1.44.17
+e AWS CLI 2.42.5. As versões completas e o digest da imagem usada estão no
+[log de preparação](evidencias/01-ambiente.txt). A imagem `latest` e a faixa de versões
+de boto3 podem mudar em execuções futuras; os resultados publicados correspondem a esse ambiente.
 
 ## Estrutura
 
@@ -162,7 +185,15 @@ chegou ao servidor, reforçando a necessidade de tolerar duplicatas.
 
 ### 2. Divisão entre dois consumidores e ordem
 
-RESULTADO_DIVISAO: preencher com os PIDs e a ordem realmente observados.
+O processo **3123 confirmou 10 guias**, e o processo **3124 confirmou outras 10**.
+Juntos, confirmaram 20 IDs distintos. A divisão igual foi observada nesta execução,
+mas não foi imposta pelo código e não é uma garantia da fila.
+
+A ordem de conclusão **não foi mantida**: `G-R-008` foi confirmada antes de `G-R-007`,
+e `G-R-014` antes de `G-R-013`. Os registros de recebimento dos dois processos, ordenados
+pelo horário dos logs, também diferiram da sequência publicada. Essa é uma observação
+dos consumidores concorrentes, não uma medição interna da ordem de retirada no servidor.
+No cenário com apenas o PID 3097, as 20 guias foram concluídas em ordem nesta execução.
 
 A fila padrão do SQS tenta preservar a ordem, mas não a garante: mensagens podem chegar
 fora de ordem. Além disso, dois consumidores podem terminar em ordem diferente da retirada.
@@ -186,7 +217,12 @@ não duplica o resultado de negócio na próxima tentativa.
 
 ### 4. Visibility timeout e DLQ
 
-RESULTADO_REENTREGA: preencher com o intervalo real e as tentativas.
+Com um consumidor, a mesma mensagem inválida foi recebida às **20:43:22,785 UTC** e
+**20:43:37,809 UTC**, com contador **1 e 2**: intervalo de **15,024 s**. Com dois
+consumidores, a inválida voltou após **15,027 s**, também com contador **1 e 2** e o
+mesmo `MessageId` dentro daquele cenário. Ela não tinha `requisicaoId`, portanto não
+foi processada nem apagada. Os atributos finais registraram zero mensagens visíveis e
+uma não visível, porque a segunda tentativa havia acabado de recebê-la novamente.
 
 O prazo começa no recebimento, e não no instante em que o erro é registrado. Durante esse
 intervalo a mensagem continua na fila, mas fica oculta para as próximas retiradas. Sem

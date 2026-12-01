@@ -1,0 +1,169 @@
+{
+  "dataUTC": "2026-12-01T20:43:06.742493+00:00",
+  "execucao": "https://github.com/n4ndo8/rota-vital-mensageria/actions/runs/46740277321",
+  "commit": "b30b6946098ea2a4b700cb48429bc8ead0d33f18",
+  "cenarios": {
+    "um": {
+      "fila": "guias-um",
+      "consumidores": 1,
+      "publicadas": 21,
+      "guiasConfirmadas": 20,
+      "guiasPorPID": {
+        "3097": 20
+      },
+      "ordemPublicacao": [
+        "R-001",
+        "R-002",
+        "R-003",
+        "R-004",
+        "R-005",
+        "R-006",
+        "R-007",
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-011",
+        "R-012",
+        "R-013",
+        "R-014",
+        "R-015",
+        "R-016",
+        "R-017",
+        "R-018",
+        "R-019",
+        "R-020"
+      ],
+      "ordemRecebimentoMantida": true,
+      "ordemConclusao": [
+        "G-R-001",
+        "G-R-002",
+        "G-R-003",
+        "G-R-004",
+        "G-R-005",
+        "G-R-006",
+        "G-R-007",
+        "G-R-008",
+        "G-R-009",
+        "G-R-010",
+        "G-R-011",
+        "G-R-012",
+        "G-R-013",
+        "G-R-014",
+        "G-R-015",
+        "G-R-016",
+        "G-R-017",
+        "G-R-018",
+        "G-R-019",
+        "G-R-020"
+      ],
+      "ordemConclusaoMantida": true,
+      "invalidaMessageId": "1bb7e4e0-3b19-4e61-b644-0a0387d73796",
+      "tentativasInvalida": [
+        {
+          "pid": 3097,
+          "instante": "2026-12-01T20:43:22.785294+00:00",
+          "tentativa": 1
+        },
+        {
+          "pid": 3097,
+          "instante": "2026-12-01T20:43:37.808887+00:00",
+          "tentativa": 2
+        }
+      ],
+      "intervaloReentregaSegundos": 15.024,
+      "atributosFinais": {
+        "ApproximateNumberOfMessagesDelayed": "0",
+        "VisibilityTimeout": "15",
+        "ApproximateNumberOfMessagesNotVisible": "1",
+        "LastModifiedTimestamp": "1796157799",
+        "QueueArn": "arn:aws:sqs:elasticmq:000000000000:guias-um",
+        "CreatedTimestamp": "1796157799",
+        "ApproximateNumberOfMessages": "0",
+        "ReceiveMessageWaitTimeSeconds": "0",
+        "DelaySeconds": "0"
+      }
+    },
+    "dois": {
+      "fila": "guias-dois",
+      "consumidores": 2,
+      "publicadas": 21,
+      "guiasConfirmadas": 20,
+      "guiasPorPID": {
+        "3124": 10,
+        "3123": 10
+      },
+      "ordemPublicacao": [
+        "R-001",
+        "R-002",
+        "R-003",
+        "R-004",
+        "R-005",
+        "R-006",
+        "R-007",
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-011",
+        "R-012",
+        "R-013",
+        "R-014",
+        "R-015",
+        "R-016",
+        "R-017",
+        "R-018",
+        "R-019",
+        "R-020"
+      ],
+      "ordemRecebimentoMantida": false,
+      "ordemConclusao": [
+        "G-R-001",
+        "G-R-002",
+        "G-R-003",
+        "G-R-004",
+        "G-R-005",
+        "G-R-006",
+        "G-R-008",
+        "G-R-007",
+        "G-R-009",
+        "G-R-010",
+        "G-R-011",
+        "G-R-012",
+        "G-R-014",
+        "G-R-013",
+        "G-R-016",
+        "G-R-015",
+        "G-R-018",
+        "G-R-017",
+        "G-R-019",
+        "G-R-020"
+      ],
+      "ordemConclusaoMantida": false,
+      "invalidaMessageId": "093ce5a1-f722-49d2-b205-a265372faaf5",
+      "tentativasInvalida": [
+        {
+          "pid": 3124,
+          "instante": "2026-12-01T20:43:41.841608+00:00",
+          "tentativa": 1
+        },
+        {
+          "pid": 3124,
+          "instante": "2026-12-01T20:43:56.868812+00:00",
+          "tentativa": 2
+        }
+      ],
+      "intervaloReentregaSegundos": 15.027,
+      "atributosFinais": {
+        "ApproximateNumberOfMessagesDelayed": "0",
+        "VisibilityTimeout": "15",
+        "ApproximateNumberOfMessagesNotVisible": "1",
+        "LastModifiedTimestamp": "1796157820",
+        "QueueArn": "arn:aws:sqs:elasticmq:000000000000:guias-dois",
+        "CreatedTimestamp": "1796157820",
+        "ApproximateNumberOfMessages": "0",
+        "ReceiveMessageWaitTimeSeconds": "0",
+        "DelaySeconds": "0"
+      }
+    }
+  },
+  "validacao": "Todos os testes e experimentos passaram"
+}

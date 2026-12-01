@@ -1,0 +1,25 @@
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python produtor.py --fila guias-dois
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.457650+00:00", "tempoNs": 1796157820457666535, "messageId": "b6c1d640-1d9f-43e8-a69e-c2bc5dd8e3fd", "pedido": {"requisicaoId": "R-001", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.459010+00:00", "tempoNs": 1796157820459017443, "messageId": "fb187862-7f6a-403a-9402-76e369873a87", "pedido": {"requisicaoId": "R-002", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.460326+00:00", "tempoNs": 1796157820460331406, "messageId": "128f0b07-16fe-4743-acaa-906690bae1a5", "pedido": {"requisicaoId": "R-003", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.461411+00:00", "tempoNs": 1796157820461417115, "messageId": "cab69a48-45c6-4828-8287-d004c9716236", "pedido": {"requisicaoId": "R-004", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.462458+00:00", "tempoNs": 1796157820462463280, "messageId": "7fb36898-6f2f-46a0-8aba-fa0821160daf", "pedido": {"requisicaoId": "R-005", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.463452+00:00", "tempoNs": 1796157820463457077, "messageId": "3ff01d67-0446-40a7-92da-265492a41c96", "pedido": {"requisicaoId": "R-006", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.464509+00:00", "tempoNs": 1796157820464514764, "messageId": "ced18804-d3e0-4127-ae93-7d7f9d4c1ff8", "pedido": {"requisicaoId": "R-007", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.465533+00:00", "tempoNs": 1796157820465539302, "messageId": "524569ef-b768-499d-8f81-91a69c775246", "pedido": {"requisicaoId": "R-008", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.466515+00:00", "tempoNs": 1796157820466520090, "messageId": "71f79c25-9348-452f-8451-755da08c675b", "pedido": {"requisicaoId": "R-009", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.467518+00:00", "tempoNs": 1796157820467523967, "messageId": "6ffbb88b-dfa8-449c-910b-abb63a00af0b", "pedido": {"requisicaoId": "R-010", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.468533+00:00", "tempoNs": 1796157820468538911, "messageId": "815d9acd-ef62-4673-9634-eda6abd3b296", "pedido": {"requisicaoId": "R-011", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.469526+00:00", "tempoNs": 1796157820469531216, "messageId": "4861717a-6d39-4740-8a90-49068c6b2db7", "pedido": {"requisicaoId": "R-012", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.470492+00:00", "tempoNs": 1796157820470497292, "messageId": "52606b8a-4976-4b4a-a5dc-25bc720bcea2", "pedido": {"requisicaoId": "R-013", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.471429+00:00", "tempoNs": 1796157820471434545, "messageId": "01ab51bf-83e2-4c42-93be-4701233d990b", "pedido": {"requisicaoId": "R-014", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.472437+00:00", "tempoNs": 1796157820472442829, "messageId": "631eb50c-5d82-4984-a939-eada8b000242", "pedido": {"requisicaoId": "R-015", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.473451+00:00", "tempoNs": 1796157820473457096, "messageId": "ee3f2aac-a091-4b79-ae6b-758becbbe255", "pedido": {"requisicaoId": "R-016", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.474430+00:00", "tempoNs": 1796157820474435195, "messageId": "be100d09-0a06-44a8-88f9-6bfb4fc5ae26", "pedido": {"requisicaoId": "R-017", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.475417+00:00", "tempoNs": 1796157820475422443, "messageId": "20e1da35-66c8-49ce-844d-0637c2111716", "pedido": {"requisicaoId": "R-018", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.476342+00:00", "tempoNs": 1796157820476346677, "messageId": "c7a85885-511c-4107-8aba-6cf088e3bdd9", "pedido": {"requisicaoId": "R-019", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.477316+00:00", "tempoNs": 1796157820477321290, "messageId": "b0d02714-e544-4b59-851a-0bcda49eea24", "pedido": {"requisicaoId": "R-020", "hospital": "H-Recife"}}
+{"evento": "PUBLICADA", "pid": 3125, "instante": "2026-12-01T20:43:40.478238+00:00", "tempoNs": 1796157820478243290, "messageId": "093ce5a1-f722-49d2-b205-a265372faaf5", "pedido": {"hospital": "H-Recife"}}
+{"evento": "PRODUTOR_CONCLUIDO", "pid": 3125, "instante": "2026-12-01T20:43:40.478260+00:00", "tempoNs": 1796157820478262459, "validas": 20, "invalidas": 1, "total": 21}
+
+Exit code: 0

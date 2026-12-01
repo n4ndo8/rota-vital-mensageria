@@ -1,0 +1,4 @@
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python criar_fila.py --fila guias-dois
+{"evento": "FILA_CRIADA", "pid": 3122, "instante": "2026-12-01T20:43:40.045920+00:00", "tempoNs": 1796157820045934106, "fila": "guias-dois", "queueUrl": "http://localhost:9324/000000000000/guias-dois", "atributos": {"ApproximateNumberOfMessagesDelayed": "0", "VisibilityTimeout": "15", "ApproximateNumberOfMessagesNotVisible": "0", "LastModifiedTimestamp": "1796157820", "QueueArn": "arn:aws:sqs:elasticmq:000000000000:guias-dois", "CreatedTimestamp": "1796157820", "ApproximateNumberOfMessages": "0", "ReceiveMessageWaitTimeSeconds": "0", "DelaySeconds": "0"}}
+
+Exit code: 0

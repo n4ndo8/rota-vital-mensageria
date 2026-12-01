@@ -1,0 +1,10 @@
+$ docker compose logs --no-color
+elasticmq-1  | 20:43:19.052 [main] INFO  org.elasticmq.server.Main$ - Starting ElasticMQ server (1.7.1) ...
+elasticmq-1  | 20:43:19.069 [elasticmq-pekko.actor.default-dispatcher-6] INFO  o.a.pekko.event.slf4j.Slf4jLogger - Slf4jLogger started
+elasticmq-1  | 20:43:19.075 [main] INFO  o.e.rest.sqs.TheSQSRestServerBuilder - Metrics MBean org.elasticmq:name=Queues successfully registered
+elasticmq-1  | 20:43:19.075 [elasticmq-pekko.actor.default-dispatcher-9] INFO  o.e.rest.sqs.TheSQSRestServerBuilder - Started SQS rest server, bind address 0.0.0.0:9324, visible server address http://localhost:9324
+elasticmq-1  | 20:43:19.075 [main] INFO  org.elasticmq.server.Main$ - === ElasticMQ server (1.7.1) started in 26 ms ===
+elasticmq-1  | 20:43:19.324 [elasticmq-pekko.actor.default-dispatcher-9] INFO  o.elasticmq.actor.QueueManagerActor - Creating queue CreateQueueData(guias-um,Some(MillisVisibilityTimeout(15000)),None,None,None,None,None,false,false,None,None,Map())
+elasticmq-1  | 20:43:40.043 [elasticmq-pekko.actor.default-dispatcher-12] INFO  o.elasticmq.actor.QueueManagerActor - Creating queue CreateQueueData(guias-dois,Some(MillisVisibilityTimeout(15000)),None,None,None,None,None,false,false,None,None,Map())
+
+Exit code: 0
